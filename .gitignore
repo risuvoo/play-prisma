@@ -1,5 +1,8 @@
-node_modules
-# Keep environment variables out of version control
-.env
+# Dependencies (anywhere, including v1/ and v2/)
+**/node_modules/
 
-/generated/prisma
+# Keep environment variables out of version control (anywhere, including v1/ and v2/)
+**/.env
+
+# Ignore generated Prisma client output (anywhere in the repo, e.g. v2/generated/prisma)
+**/generated/prisma/
